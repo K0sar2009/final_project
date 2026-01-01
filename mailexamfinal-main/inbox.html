@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W3.CSS Template</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="mobile-header">
+        <i class="fa fa-bars" id="hamburger"></i>
+
+        <div class="new-message-box" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <span>New Message</span>
+            <i class="fa fa-pencil"></i>
+        </div>
+    </div>
+
+    <main class="container-fluid">
+        <section class="row">
+            <aside class="col-md-3 sidebar">
+
+
+                <div class="sidebar-close">
+                    <button id="closeSidebar">
+                        Cancel <i class="fa fa-close"></i>
+                    </button>
+                </div>
+
+                <section class="new-message-box" data-bs-toggle="modal" data-bs-target="#exampleModal">
+
+                    <span>New Message</span>
+                    <i class="fa fa-pencil"></i>
+
+                </section>
+
+                <section>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    inbox
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div>
+                                        <a href="#" id="person1" onclick="getMail(0)"> </a>
+                                    </div>
+                                    <div>
+                                        <a href="#" id="person2" onclick="getMail(1)"> </a>
+                                    </div>
+                                    <div>
+                                        <a href="#" id="person3" onclick="getMail(2)"> </a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                <section>
+                    <a class="fa fa-paper-plane w3-margin-right" href="#"> sent</a>
+                </section>
+                <section>
+                    <a class="fa fa-hourglass-end w3-margin-right" href="#">Drafts</a>
+                </section>
+                <section>
+                    <a class="fa fa-trash w3-margin-right" href="#">Trash</a>
+                </section>
+            </aside>
+            <article class="col-md-8">
+                <img id="pic" class="mail-pic" alt="" width="25%">
+
+                <h5>
+                    Subject: <span id="subject"></span>
+                </h5>
+
+                <p>
+                    <i class="fa fa-clock-o"></i>
+                    From <span id="from"></span>
+                </p>
+
+                <div id="btns">
+                    <a href="#"> Reply <i class="w3-margin-left fa fa-mail-reply"></i></a>
+                    <a href="#"> Forward <i class="w3-margin-left fa fa-arrow-right"></i></a>
+                </div>
+                <hr>
+                <p id="mailbody">
+
+                </p>
+
+            </article>
+
+
+        </section>
+    </main>
+
+    <div class="modal fade" id="exampleModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content send-mail-modal">
+
+                <div class="send-mail-header">
+                    <span>Send Mail</span>
+                    <button type="button" data-bs-dismiss="modal">&times;</button>
+                </div>
+
+                <div class="send-mail-body">
+                    <label>To</label>
+                    <input type="text">
+
+                    <label>From</label>
+                    <input type="text">
+
+                    <label>Subject</label>
+                    <input type="text">
+
+                    <textarea placeholder="What's on your mind?"></textarea>
+                </div>
+
+                <div class="send-mail-footer">
+                    <button class="cancel-btn" data-bs-dismiss="modal">
+                        Cancel <i class="fa fa-close"></i>
+                    </button>
+
+                    <button class="send-btn">
+                        Send <i class="fa fa-paper-plane"></i>
+                    </button>
+                </div>
+
+
+
+                <script>
+                    const mails = [
+                        {
+                            pic: "images/avatar3.png",
+                            name: "Borge Refsnes",
+                            date: "Sep 27, 2015",
+                            subject: "Remember Me",
+                            mailbody: `Hello, i just wanted to let you know that i'll be home at lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+                           Best Regards,
+                         Borge Refsnes`
+                        },
+                        {
+                            pic: "images/avatar5.png",
+                            name: "Jane Doe",
+                            date: " Sep 25, 2015",
+                            subject: "None",
+                            mailbody: `Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+                              Forever yours,
+                                Jane`
+                        },
+                        {
+                            pic: "images/avatar2.png",
+                            name: "John Doe",
+                            date: "Sep 23, 2015",
+                            subject: "None",
+                            mailbody: `Welcome.
+
+                               That's it!`
+                        }
+                    ];
+
+                    const mailpic = document.getElementById("pic");
+                    const mailfrom = document.getElementById("from");
+                    const mailsubject = document.getElementById("subject");
+                    const mailbody = document.getElementById("mailbody");
+                    const person1 = document.getElementById("person1");
+                    const person2 = document.getElementById("person2");
+                    const person3 = document.getElementById("person3");
+
+                    function getMail(i) {
+                        mailpic.classList.remove("show");
+
+                        mailpic.src = mails[i].pic;
+                        mailfrom.innerHTML = mails[i].name + ", " + mails[i].date;
+                        mailsubject.innerHTML = mails[i].subject;
+                        mailbody.innerHTML = mails[i].mailbody.replace(/\n/g, "<br>");
+
+
+                        setTimeout(() => {
+                            mailpic.classList.add("show");
+                        }, 10);
+                    }
+
+                    person1.innerHTML = mails[0].name;
+                    person2.innerHTML = mails[1].name;
+                    person3.innerHTML = mails[2].name;
+
+                    getMail(0);
+
+
+
+                    const hamburger = document.getElementById("hamburger");
+                    const sidebar = document.querySelector(".sidebar");
+                    const closeSidebar = document.getElementById("closeSidebar");
+
+                    hamburger.addEventListener("click", () => {
+                        sidebar.classList.add("show");
+                    });
+
+                    closeSidebar.addEventListener("click", () => {
+                        sidebar.classList.remove("show");
+                    });
+                    document.querySelectorAll(".accordion-body a").forEach(item => {
+                        item.addEventListener("click", () => {
+                            if (window.innerWidth <= 768) {
+                                sidebar.classList.remove("show");
+                            }
+                        });
+                    });
+
+                </script>
+
+</body>
+
+</html>

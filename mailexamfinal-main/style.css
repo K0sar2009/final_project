@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.accordion-button {
+    background-color: #ed3e31 !important;
+    color: #fafafa !important;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    padding: 10px 40px 10px 45px;
+
+}
+
+
+.accordion-button::before {
+    content: "\f0e0";
+    font-family: FontAwesome;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+}
+
+
+.accordion-button::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    transform: rotate(-135deg);
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    margin-top: -5px;
+}
+
+
+
+.accordion-body {
+    padding: 2px !important;
+}
+
+.accordion-body>div {
+    border-bottom: 0.5px solid #cccccc;
+}
+
+#pic {
+    opacity: 0;
+    transform: translateY(-15px);
+    transition: all 0.25s ease;
+}
+
+#pic.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.accordion-body a {
+    display: grid !important;
+    grid-template-columns: 50px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 10px;
+    padding: 25px !important;
+    text-decoration: none;
+}
+
+
+.accordion-body a:hover {
+    background-color: #efeeee;
+    transition: 0.3s;
+}
+
+
+.accordion-body a::before {
+    content: "";
+    grid-row: 1 / span 2;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.accordion-body a {
+    color: #787777;
+    font-size: 18px;
+    font-weight: 530;
+}
+
+
+.accordion-body a::after {
+    grid-column: 1 / span 2;
+    margin-top: 8px;
+    font-size: 15px;
+    color: #000000;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+#subject {
+    color: rgb(100, 99, 99);
+    font-weight: 400;
+}
+
+article h5 {
+    color: rgb(100, 99, 99);
+    font-weight: 400;
+}
+
+p span#from {
+    font-size: 18px;
+    color: #0e0e0e;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#mailbody {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #040404;
+}
+
+
+
+
+
+#person1::before {
+    background-image: url("images/avatar3.png");
+}
+
+#person1::after {
+    content: "Subject: Remember Me\A\AHello, i just wanted to let you know\Athat i'll be home at lorem ipsum dolor sit amet...";
+}
+
+
+#person2::before {
+    background-image: url("images/avatar5.png");
+}
+
+#person2::after {
+    content: "Lorem ipsum dolor sit amet,\Aonsectetur adipiscing elit...";
+}
+
+
+#person3::before {
+    background-image: url("images/avatar2.png");
+}
+
+#person3::after {
+    content: " Welcome!";
+}
+
+
+
+#btns {
+    display: flex;
+    gap: 3px;
+    width: auto;
+    background: none;
+    margin: 8px 0;
+}
+
+#btns a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 22px;
+    background-color: #f3f3f3;
+    color: #000000;
+    font-size: 14.2px;
+    text-decoration: none;
+    border-radius: 1px;
+
+}
+
+#btns a:hover {
+    background-color: #e0e0e0;
+}
+
+.new-message-box:hover {
+    background-color: #b0b0b0;
+
+}
+
+
+.accordion-button:hover {
+    background-color: #b0b0b0 !important;
+
+}
+
+
+aside section a {
+    display: block;
+    padding: 6px 0;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000000;
+}
+
+.send-mail-modal {
+    border-radius: 0;
+    border: none;
+}
+
+
+.send-mail-header {
+    background-color: #f44336;
+    color: #fff;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+}
+
+.send-mail-header button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+
+.send-mail-body {
+    padding: 20px;
+}
+
+.send-mail-body label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.send-mail-body input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.send-mail-body textarea {
+    width: 100%;
+    height: 140px;
+    padding: 10px;
+    border: 1px solid #ddd;
+
+    font-size: 14px;
+
+}
+
+.send-mail-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+}
+
+
+.cancel-btn {
+    background-color: #f44336;
+    border: none;
+    color: #fff;
+    padding: 10px 17px;
+    font-size: 14px;
+    cursor: pointer;
+
+}
+
+
+.send-btn {
+    background-color: #ebebeb;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+
+}
+
+.new-message-box {
+    background-color: #5f5e5e;
+    color: #fff;
+    padding: 18px;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    position: relative;
+}
+
+aside section a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+    width: 100%;
+}
+
+
+aside section a:hover,
+aside section a:focus,
+aside section a:active {
+    color: #000;
+    text-decoration: none;
+}
+
+
+aside section a:hover {
+    background-color: #d6d6d6;
+}
+
+
+aside section a.active {
+    background-color: #d6d6d6;
+}
+
+
+.mobile-header {
+    display: none;
+    padding: 10px 15px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mobile-header i {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+.mobile-header .new-message-box {
+    background: #ec3232;
+    padding: 10px ;
+   
+}
+
+
+.sidebar-close {
+    display: none;
+    padding: 5px;
+    border-bottom: 1px solid #ffffff;
+}
+
+.sidebar-close button {
+    width: 100%;
+    padding: 10px;
+    background: #faf6f6;
+    color: #000000;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    text-align: left;
+}
+
+
+@media (max-width: 768px) {
+
+    .mobile-header {
+        display: flex;
+    }
+
+    aside.sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 85%;
+        height: 100%;
+        background: #fff;
+        z-index: 1000;
+        overflow-y: auto;
+        transition: 0.3s ease;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.25);
+    }
+
+    aside.sidebar.show {
+        left: 0;
+    }
+
+    .sidebar-close {
+        display: block;
+    }
+
+    article.col-md-8 {
+        width: 100%;
+    }
+}
+
+
+
+
+
